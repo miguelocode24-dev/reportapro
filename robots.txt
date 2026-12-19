@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miguelocode24-dev.github.io/reportapro/sitemap.xml
